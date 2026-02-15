@@ -1,0 +1,46 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_id": "69919cb3cefa6c9b75b68c96",
+  "description": "Orchestrates the marketing team, routes briefs to specialized agents, and aggregates content, SEO insights, and graphics into unified deliverables",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "campaign_summary": "string",
+    "content_output": "string",
+    "content_headline": "string",
+    "content_cta": "string",
+    "content_hashtags": "string",
+    "seo_score": "string",
+    "seo_keywords": "string",
+    "seo_meta_title": "string",
+    "seo_meta_description": "string",
+    "seo_suggestions": "string",
+    "graphics_concept": "string",
+    "graphics_elements": "string",
+    "overall_status": "string"
+  },
+  "example_response": {
+    "campaign_summary": "Summary of the campaign brief received",
+    "content_output": "The generated marketing content from Content Writer",
+    "content_headline": "Main headline from content creation",
+    "content_cta": "Call to action from content",
+    "content_hashtags": "Hashtags for social media",
+    "seo_score": "SEO readiness score",
+    "seo_keywords": "Primary keywords identified",
+    "seo_meta_title": "Optimized meta title",
+    "seo_meta_description": "Optimized meta description",
+    "seo_suggestions": "SEO improvement suggestions",
+    "graphics_concept": "Visual concept description",
+    "graphics_elements": "Design elements used",
+    "overall_status": "Overall status of the marketing package"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/image.png"
+      }
+    ]
+  }
+}

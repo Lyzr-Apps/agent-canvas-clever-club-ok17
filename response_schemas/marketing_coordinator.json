@@ -1,0 +1,22 @@
+{
+  "agent_name": "Marketing Coordinator",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "is_manager": true,
+  "schema": {
+    "campaign_summary": "string",
+    "content_output": "string",
+    "content_headline": "string",
+    "content_cta": "string",
+    "content_hashtags": "string",
+    "seo_score": "string",
+    "seo_keywords": "string",
+    "seo_meta_title": "string",
+    "seo_meta_description": "string",
+    "seo_suggestions": "string",
+    "graphics_concept": "string",
+    "graphics_elements": "string",
+    "overall_status": "string"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "agent_name": "SEO Analyst Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "seo_score": "string",
+    "primary_keywords": "string",
+    "secondary_keywords": "string",
+    "meta_title": "string",
+    "meta_description": "string",
+    "improvement_suggestions": "string",
+    "keyword_density_analysis": "string",
+    "content_structure_feedback": "string",
+    "overall_assessment": "string"
+  }
+}

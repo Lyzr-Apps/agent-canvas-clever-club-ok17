@@ -1,0 +1,21 @@
+{
+  "manager": {
+    "name": "Marketing Coordinator",
+    "agent_id": "69919cb3cefa6c9b75b68c96"
+  },
+  "sub_agents": [
+    {
+      "name": "Content Writer Agent",
+      "agent_id": "69919c9ef3335026d5c47016"
+    },
+    {
+      "name": "SEO Analyst Agent",
+      "agent_id": "69919c8e3d763184046ef87b"
+    },
+    {
+      "name": "Graphics Generator Agent",
+      "agent_id": "69919c8ecaa3b7ad40e71574",
+      "has_image_output": true
+    }
+  ]
+}

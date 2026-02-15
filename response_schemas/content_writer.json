@@ -1,0 +1,15 @@
+{
+  "agent_name": "Content Writer Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "schema": {
+    "content_type": "string",
+    "headline": "string",
+    "body_content": "string",
+    "call_to_action": "string",
+    "hashtags": "string",
+    "variations": "string",
+    "tone_notes": "string"
+  }
+}
